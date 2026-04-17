@@ -15,6 +15,7 @@ I want to send people here from my social profiles.
 – Smooth hover animations on the link buttons
 – Google Font: Inter
 – Use pink and yellow gradients in light mode, purple and blue in dark mode.
+– Add cutouts of siberian huskies as a background pattern (SVG or PNG)
 
 ## Links
 Display these as stacked buttons, full-width within the card:
